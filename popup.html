@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page QA Checker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="ring" id="ring" aria-label="QA score">
+      <svg viewBox="0 0 36 36" width="64" height="64">
+        <circle cx="18" cy="18" r="15.9" class="bg"></circle>
+        <circle cx="18" cy="18" r="15.9" class="fg" id="ring-fg" stroke-dasharray="0 100"></circle>
+      </svg>
+      <span id="score">–</span>
+    </div>
+    <div class="head-text">
+      <h1>Page QA Checker</h1>
+      <div class="host" id="host">Scanning…</div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="filters" id="filters">
+      <button data-f="all" class="on">All</button>
+      <button data-f="error">Errors</button>
+      <button data-f="warn">Warnings</button>
+      <button data-f="info">Info</button>
+    </div>
+    <div class="actions">
+      <button id="rescan" title="Scan again">&#8635;</button>
+    </div>
+  </div>
+
+  <div id="notice" class="notice" hidden></div>
+
+  <main id="results"></main>
+
+  <section class="links-box">
+    <div class="links-head">
+      <strong>Broken links</strong>
+      <span class="muted" id="links-status">Not checked yet</span>
+    </div>
+    <div class="row">
+      <button id="check-links" class="primary">Check links</button>
+      <button id="check-external" hidden>Also check external links</button>
+    </div>
+  </section>
+
+  <footer>
+    <button id="copy-md">Copy report (Markdown)</button>
+    <button id="copy-jira">Copy for Jira</button>
+  </footer>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
