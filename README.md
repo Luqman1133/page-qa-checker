@@ -129,7 +129,7 @@ See [PRIVACY.md](PRIVACY.md).
 
 ## Tested
 
-Tested in real Chromium on a deliberately broken page (all checks above fire correctly, element highlight and the internal and external link checks work, Markdown and Jira reports are generated) and on a clean page (score 100, zero false positives). Not yet tested across many real-world sites. Please [open an issue](https://github.com/Luqman1133/page-qa-checker/issues) with the URL of any false positive.
+Tested in real Chromium on a deliberately broken page (all checks above fire correctly, element highlight and the internal and external link checks work, Markdown and Jira reports are generated) and on a clean page (score 100, zero false positives). The automated browser cannot click the toolbar icon, so the test build granted host access in place of the `activeTab` permission a real click gives; the shipped manifest uses `activeTab` only. Not yet tested across many real-world sites. Please [open an issue](https://github.com/Luqman1133/page-qa-checker/issues) with the URL of any false positive.
 
 ## License
 
